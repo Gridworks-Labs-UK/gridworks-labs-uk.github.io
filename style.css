@@ -50,3 +50,7 @@ footer{background:var(--ink);color:#d8dedb;padding:3rem 0;font-size:.92rem}foote
 .glogo{width:100%;max-width:440px}.pitch p{margin:1.4rem 0}.tagd{border:1px solid #ffc93c;color:#ffc93c;border-radius:99px;padding:.2rem .9rem;font-size:.85rem}
 figure video,.shot{width:100%;height:auto;border-radius:22px;border:2px solid #b8860b;background:#000}figcaption{font-size:.85rem;color:#aeb6b3;text-align:center;margin-top:.6rem}
 @media(max-width:900px){.game-row{grid-template-columns:1fr}.game-row figure{width:min(360px,100%);justify-self:center}}
+
+.bwtop{background:var(--forest);padding:4rem 0}.bwtop h1{font-size:clamp(2.6rem,6vw,4.5rem);margin-bottom:1.2rem}
+.benefit{padding:5rem 0}.benefit.tint,.legal{background:var(--mist)}.benefit h2,.legal h2{margin-bottom:1rem;font-size:clamp(1.8rem,4vw,2.8rem)}.benefit ul{margin:1.2rem 0 0 1.2rem}
+.legal{padding:4rem 0}.legal ul{list-style:none;margin-bottom:1.5rem}.legal li{border-bottom:1px solid #0002;padding:.7rem 0;font-weight:600}
